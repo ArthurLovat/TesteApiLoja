@@ -1,0 +1,226 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Produtos
+meta:
+  id: wrk_a81330a6a6ad491a8ae7b21a219b40d3
+  created: 1770328965904
+  modified: 1770328965904
+  description: ""
+collection:
+  - url: "{{base_url}}/PrecoProduto/Retornar"
+    name: /PrecoProduto/Retornar
+    meta:
+      id: req_991bd48922dd42c4986416418b197a0c
+      created: 1770315322877
+      modified: 1770332473905
+      isPrivate: false
+      description: ""
+      sortKey: -1770315322877
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "idFilial": 1,
+          "idProduto": 2,
+          "idTabelaPreco": 1
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.3.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: "{{base_url}}/Produto/Listar"
+    name: /Produto/Listar
+    meta:
+      id: req_edc9a807a663492ba57535887964beb3
+      created: 1770315360377
+      modified: 1770332438020
+      isPrivate: false
+      description: ""
+      sortKey: -1770315360377
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "IdProduto": 1,
+          "Nome": "Nome do Produto",
+          "Situacao": 1,
+          "IdHierarquiaProduto": "string",
+          "IdMarcaProduto": 1,
+          "IdFornecedor": 1,
+          "IdFamilia": 1,
+          "DataAlteracao": "2026-02-05T18:49:48.667Z"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.3.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: "{{base_url}}/Produto/{id}"
+    name: /Produto/{id}
+    meta:
+      id: req_e643d92c328d4bfc839817cf05c8029e
+      created: 1770315396025
+      modified: 1770329208284
+      isPrivate: false
+      description: ""
+      sortKey: -1770315396025
+    method: GET
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "ItensOperacao": [], 
+          "FinalizadoresOperacao": [],
+          "Id_Operacao": 0,
+          "Codigo_Filial": 1,
+          "Data_Movimento": "2023-10-27T00:00:00",
+          "Operacao": 1,
+          "Operacao_Concluida": true,
+          "Cancelado": 0,
+          "Cpf_Cliente": "000.000.000-00",
+          "Nome_Cliente": "Nome do Cliente",
+          "ValorTotalLiquido": 100.00,
+          "Observacoes": "Exemplo de venda via integração"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.3.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: "{{base_url}}/Produto/Salvar"
+    name: /Produto/Salvar
+    meta:
+      id: req_9f3f1971f1044ab2b0b4eed75687957b
+      created: 1770332490921
+      modified: 1770334159849
+      isPrivate: false
+      description: ""
+      sortKey: -1770332490921
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "IdProduto": 0,
+          "Nome": "Novo Produto PDV",
+          "Situacao": 1,
+          "PrecoVenda": 50.00,
+          "PrecoCusto": 25.00,
+          "UnidadeMedida": { "IdUnidadeMedida": 1 },
+          "Ncm": "1234.56.78",
+          "CodMercadoria": 100,
+          "EnviarBalanca": false,
+          "UsarComandaFood": true,
+          "UsarDeliveryFood": true,
+          "CobrarTaxaServicoFood": true,
+          "AtributoItens": [],
+          "Familia": null
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.3.1
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: "{{base_url}}/Produto/Salvar"
+    name: /Produto
+    meta:
+      id: req_ae99031a9454440e9f5dbbe2eb468f8e
+      created: 1770334172898
+      modified: 1770334172898
+      isPrivate: false
+      description: ""
+      sortKey: -1770323943473
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "IdProduto": 0,
+          "Nome": "Novo Produto PDV",
+          "Situacao": 1,
+          "PrecoVenda": 50.00,
+          "PrecoCusto": 25.00,
+          "UnidadeMedida": { "IdUnidadeMedida": 1 },
+          "Ncm": "1234.56.78",
+          "CodMercadoria": 100,
+          "EnviarBalanca": false,
+          "UsarComandaFood": true,
+          "UsarDeliveryFood": true,
+          "CobrarTaxaServicoFood": true,
+          "AtributoItens": [],
+          "Familia": null
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.3.1
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_6926f82f419e4d7d92165663967f83ef
+    created: 1770315322872
+    modified: 1770315322872
+environments:
+  name: Base Environment
+  meta:
+    id: env_76c13d08e2f747eaa2d892e2eafda44c
+    created: 1770315322870
+    modified: 1770329145345
+    isPrivate: false
+  data:
+    base_url: http://localhost/ApiFood
+    token: ""

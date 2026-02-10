@@ -1,0 +1,135 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Operacoes
+meta:
+  id: wrk_0c1ca7ff3b4d44acaf71f6e45a8b6c21
+  created: 1770315322866
+  modified: 1770327168863
+  description: ""
+collection:
+  - url: localhost/ApiFood/OperacaoPdv/Cancelar
+    name: POST-OperacaoPdvCancelar
+    meta:
+      id: req_576f35dd28fc49a59287070174ef9502
+      created: 1770315322877
+      modified: 1770318634122
+      isPrivate: false
+      description: ""
+      sortKey: -1770315322877
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "idUsuarioCancelamento": 1,
+          "idOperacao": 2
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.3.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: localhost/ApiFood/OperacaoPdv/Listar
+    name: POST-OperacaoPdv-Listar
+    meta:
+      id: req_bae03a0223174837a61d198cc9fbfc5b
+      created: 1770315360377
+      modified: 1770318563059
+      isPrivate: false
+      description: ""
+      sortKey: -1770315360377
+    method: POST
+    body:
+      mimeType: application/json
+      text: |
+        {
+          "dataInicio": "2026-02-05T15:11:28.9142193-03:00",
+          "dataFim": "2026-02-05T15:11:28.9142193-03:00",
+          "idFilial": 3,
+          "idUsuarioCaixa": 4,
+          "idEntidadeCliente": 5,
+          "tipoOperacao": 6,
+          "situacaoProcessamento": 7,
+          "cancelado": 8,
+          "numeroNota": 9
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.3.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: localhost/ApiFood/OperacaoPdv/Listar
+    name: POST-OperacaoPDVSalvar
+    meta:
+      id: req_552b29111ccc445193d53d72fb119086
+      created: 1770315396025
+      modified: 1770318674198
+      isPrivate: false
+      description: ""
+      sortKey: -1770315396025
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "ItensOperacao": [], 
+          "FinalizadoresOperacao": [],
+          "Id_Operacao": 0,
+          "Codigo_Filial": 1,
+          "Data_Movimento": "2023-10-27T00:00:00",
+          "Operacao": 1,
+          "Operacao_Concluida": true,
+          "Cancelado": 0,
+          "Cpf_Cliente": "000.000.000-00",
+          "Nome_Cliente": "Nome do Cliente",
+          "ValorTotalLiquido": 100.00,
+          "Observacoes": "Exemplo de venda via integração"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.3.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_c24f3bbe35222060fe86f51ae7fb3a1e6faf203a
+    created: 1770315322872
+    modified: 1770315322872
+environments:
+  name: Base Environment
+  meta:
+    id: env_c24f3bbe35222060fe86f51ae7fb3a1e6faf203a
+    created: 1770315322870
+    modified: 1770315322870
+    isPrivate: false
